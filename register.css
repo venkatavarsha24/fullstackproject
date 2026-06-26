@@ -1,0 +1,84 @@
+form{
+    /* border: 1px solid black; */
+    box-shadow: 3px 3px 20px 5px black;
+    border-radius: 12px;
+    height:550px;
+    width:400px;
+    margin-left:80px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color:whitesmoke;
+    margin-top: 80px;
+    
+}
+
+body{
+     display:flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+}
+
+
+
+a{
+    margin-left: 80px;
+}
+#button{
+    width:80px;
+    height: 30px;
+    margin-left: 60px;
+    background-color: rgb(186, 179, 179);
+    font-size: 15px;
+}
+#button:hover{
+    background-color: lightgray;
+    cursor: pointer;
+}
+#email{
+    width: 210px;
+    height: 30px;
+
+}
+#email:hover{
+    background-color: lightgray;
+    cursor:pointer;
+}
+
+#password{
+    width: 210px;
+    height: 30px;
+
+}
+#password:hover{
+    background-color: lightgray;
+    cursor:pointer;
+}
+#mobileno{
+    width: 210px;
+    height: 30px;
+
+}
+#mobileno:hover{
+    background-color: lightgray;
+    cursor:pointer;
+}
+#fullname{
+    width: 210px;
+    height: 30px;
+
+}
+#fullname:hover{
+    background-color: lightgray;
+    cursor:pointer;
+}
+
+
+h3{
+    margin-left: 20px;
+}
+#login{
+    margin-left: 35px;
+}
